@@ -1,0 +1,39 @@
+{"prompt": "<|user|>\n수강신청은 어떤 순서대로 진행되나요?\n<|assistant|>\n", "completion": "학년별, 전공별 순서로 진행된 뒤 전체 신청이 열립니다."}
+{"prompt": "<|user|>\n학부연구생도 학과 세미나에 참여해도 되나요?\n<|assistant|>\n", "completion": "누구나 참여 가능하며, 발표는 주로 대학원생이나 교수님이 진행합니다."}
+{"prompt": "<|user|>\n교내 실험실에서 일할 경우 어떤 안전교육이 필수인가요?\n<|assistant|>\n", "completion": "화학물질 취급, 실험 기기 사용법 등 정기 안전교육을 이수해야 합니다."}
+{"prompt": "<|user|>\n휴학생도 계절학기를 수강할 수 있나요?\n<|assistant|>\n", "completion": "네, 휴학생도 계절학기 수강 신청이 가능합니다."}
+{"prompt": "<|user|>\n사이버 강의에서 팀 프로젝트가 진행될 수 있나요?\n<|assistant|>\n", "completion": "네, 온라인 토론방과 화상회의를 활용해 팀 프로젝트를 진행하기도 합니다."}
+{"prompt": "<|user|>\n외국인 학생을 위한 학과 튜터링 제도가 있나요?\n<|assistant|>\n", "completion": "학과별로 유학생 전담 튜터링 프로그램을 운영 중입니다."}
+{"prompt": "<|user|>\n알바 때문에 수업 시간을 조정하고 싶어요. 가능할까요?\n<|assistant|>\n", "completion": "본인이 직접 시간표를 조정해야 하며, 교수님 재량으로는 바꿀 수 없습니다."}
+{"prompt": "<|user|>\n졸업논문 대신 캡스톤 프로젝트로 대체가 되나요?\n<|assistant|>\n", "completion": "일부 공학 계열에서 졸업논문을 캡스톤 프로젝트로 대체 인정합니다."}
+{"prompt": "<|user|>\n중복된 수업을 취소하려면 어떻게 해야 하나요?\n<|assistant|>\n", "completion": "수강신청 정정 기간 내에 학사관리시스템을 통해 취소하시면 됩니다."}
+{"prompt": "<|user|>\n면학장학금 신청 시 성적 기준이 있나요?\n<|assistant|>\n", "completion": "최소 평점 2.5 이상의 성적 기준을 요구합니다."}
+{"prompt": "<|user|>\n논문 심사 일정은 어떻게 잡히나요?\n<|assistant|>\n", "completion": "지도교수님과 상의 후, 학과 또는 대학원 행정실에서 일정을 확정합니다."}
+{"prompt": "<|user|>\n교내 어린이집을 이용할 수 있나요?\n<|assistant|>\n", "completion": "재학생 자녀 및 교직원 자녀 우선으로 이용 가능합니다."}
+{"prompt": "<|user|>\n도서관 좌석 배정은 주말에도 되나요?\n<|assistant|>\n", "completion": "네, 주말에도 동일하게 온라인 예약 시스템을 이용할 수 있습니다."}
+{"prompt": "<|user|>\n입학금 환불 요청은 어디에 해야 하나요?\n<|assistant|>\n", "completion": "입학처로 문의하셔야 하며, 환불 절차는 등록금 환불 규정에 따릅니다."}
+{"prompt": "<|user|>\n동아리 대표가 바뀌면 학교에 보고해야 하나요?\n<|assistant|>\n", "completion": "네, 학생지원팀에 변경된 대표 정보를 제출해야 합니다."}
+{"prompt": "<|user|>\n대체 시험을 치르는 조건은 무엇인가요?\n<|assistant|>\n", "completion": "공인된 사유(병가, 경조사 등)로 결석했을 경우 담당 교수의 승인을 받아 대체 시험 가능합니다."}
+{"prompt": "<|user|>\n학생증 분실 시 바로 재발급할 수 있나요?\n<|assistant|>\n", "completion": "분실 신고 후 일정 기간 후에 재발급이 가능하며, 임시증을 발급받을 수도 있습니다."}
+{"prompt": "<|user|>\n기숙사 호실 이동은 중간에 할 수 있나요?\n<|assistant|>\n", "completion": "원칙적으로 학기 중에는 어렵지만, 특별 사유가 있으면 문의 가능합니다."}
+{"prompt": "<|user|>\n비자 연장을 위한 서류 발급이 가능한가요?\n<|assistant|>\n", "completion": "국제처에서 재학증명서, 출석증명서 등 필요한 서류를 발급해드립니다."}
+{"prompt": "<|user|>\nOT 때 못 들은 안내사항은 어디서 볼 수 있나요?\n<|assistant|>\n", "completion": "학교 홈페이지 신입생 안내 게시판에 요약 자료가 올라와 있습니다."}
+{"prompt": "<|user|>\n해외 봉사단 모집 시기가 궁금해요.\n<|assistant|>\n", "completion": "방학 전인 5월과 11월에 국제처에서 모집 공고를 올립니다."}
+{"prompt": "<|user|>\n복학 원서 접수 후 철회가 가능한가요?\n<|assistant|>\n", "completion": "접수 마감 전까지 학사관리시스템에서 취소할 수 있습니다."}
+{"prompt": "<|user|>\n학교에서 주는 기념품은 언제 받을 수 있나요?\n<|assistant|>\n", "completion": "입학식, 졸업식 등 특별 행사 시 배부되며, 학년별로 다른 품목이 있을 수 있습니다."}
+{"prompt": "<|user|>\n재학생 신분으로 공식 봉사단체 활동에 참여 가능한가요?\n<|assistant|>\n", "completion": "학교 소속 봉사단이면 문제없으며, 개인 활동 시 학점 인정 여부는 불확실합니다."}
+{"prompt": "<|user|>\n전공 과목 미이수 상태로 졸업이 가능한가요?\n<|assistant|>\n", "completion": "필수 전공 학점을 충족하지 못하면 졸업이 불가합니다."}
+{"prompt": "<|user|>\n시험 중 부정행위 적발 시 처벌은 어떻게 되나요?\n<|assistant|>\n", "completion": "무효 처리 및 학칙에 따른 징계가 내려질 수 있습니다."}
+{"prompt": "<|user|>\n예술대 공연 일정은 어디서 공지되나요?\n<|assistant|>\n", "completion": "예술대 홈페이지 또는 교내 포스터를 통해 안내됩니다."}
+{"prompt": "<|user|>\n교내 데이트폭력 상담은 어디에서 받을 수 있나요?\n<|assistant|>\n", "completion": "학생상담센터나 성평등상담실을 통해 도움을 받을 수 있습니다."}
+{"prompt": "<|user|>\n다음 학기 휴학을 미리 신청해도 되나요?\n<|assistant|>\n", "completion": "네, 일정 기간 내에 미리 신청이 가능합니다."}
+{"prompt": "<|user|>\n석사과정 논문 중간발표는 의무인가요?\n<|assistant|>\n", "completion": "학과별로 다르지만 대체로 중간발표를 거쳐야 최종 심사를 받을 수 있습니다."}
+{"prompt": "<|user|>\n교외 영어 어학연수도 학점으로 인정되나요?\n<|assistant|>\n", "completion": "학교에서 승인한 정식 연수 프로그램은 일부 학점으로 인정될 수 있습니다."}
+{"prompt": "<|user|>\n졸업식 때 학위복 외 다른 복장을 착용해도 되나요?\n<|assistant|>\n", "completion": "원칙적으로 학위복 착용을 권장하지만, 개인적 이유가 있으면 다른 복장도 가능합니다."}
+{"prompt": "<|user|>\n동아리와 학생회 활동을 병행할 수 있나요?\n<|assistant|>\n", "completion": "물론 가능합니다. 단, 시간 조율이 필요하니 각 단체와 협의하세요."}
+{"prompt": "<|user|>\n일부 강의 자료가 열리지 않는데 어떻게 해야 하나요?\n<|assistant|>\n", "completion": "e러닝 시스템 관리자나 교수님께 문의하여 파일 재업로드를 요청하시면 됩니다."}
+{"prompt": "<|user|>\n교내 영어 말하기 대회 신청은 어디서 하나요?\n<|assistant|>\n", "completion": "어학원 홈페이지에서 접수 창구를 운영합니다."}
+{"prompt": "<|user|>\n도서 기증을 하려면 어떻게 하면 되나요?\n<|assistant|>\n", "completion": "도서관 안내 데스크에 문의 후, 기증 절차에 따라 접수하시면 됩니다."}
+{"prompt": "<|user|>\n공결 신청서에 의료기관 진단서가 꼭 필요한가요?\n<|assistant|>\n", "completion": "병가 공결인 경우 반드시 진단서를 첨부해야 합니다."}
+{"prompt": "<|user|>\n학술모임을 위해 주말에 강의실 사용이 가능할까요?\n<|assistant|>\n", "completion": "학과 사무실에 문의하여 사전 승인을 받으면 주말에도 사용 가능합니다."}
+{"prompt": "<|user|>\n국내 교류 학생도 장학금 대상이 되나요?\n<|assistant|>\n", "completion": "교류 기간에는 소속 학교 기준으로 장학금 심사를 받게 됩니다."}
